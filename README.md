@@ -24,6 +24,9 @@
 6. Go ломать хеши! Пишем свой хешкрекер... [статья](https://xakep.ru/2026/07/16/go-hashcracking/), [код](06_hashcracking)  
 (_изучаем select, организовываем совместную работу горутин, используем профайлер для обнаружения проблем_)
 
+7. Go командовать! Пишем свой C2-сервер на Go: [статья](https://xakep.ru/), [код](07_c2server)  
+(_изучаем сетевое взаимодействие и знакомимся со структурой приложения_)
+
 ## Attributions
 
 The Gopher illustration used in this project is based on the artwork by [Maria Letta](https://github.com/MariaLetta), provided under the [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) license.
